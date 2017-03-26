@@ -5,3 +5,10 @@ To check out our project, just follow the directions [here](https://developers.g
 Then edit the js file to make it your own.
 
 Good luck!
+
+Some errors you might come across:
+
+* If locationsID error
+    * gcloud config set functions/region us-central1
+* -bash permission denied error
+    * Chmod a+rwx sdk-dir/gactions
